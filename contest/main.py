@@ -1,5 +1,5 @@
 def create_phone_number(lst: list) -> str:
-    """Решение для Задачи 1"""
+    "test"
     pass
 
 def duplicate_encode(text: str) -> str:
